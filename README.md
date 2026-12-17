@@ -1,13 +1,20 @@
-## kaneXBT
+<h1 align="center">kaneXBT</h1>
 
+<p align="center">
+  Cyber Security Student
+</p>
 
--->
+---
+## What I am currently doing
 
---> 🌱 I’m currently learning rust 
+* I’m currently learning rust 
 
---> 📫 How to reach me: discord kaneeeeeeeeeeeeeeeeeeeeeeeeeeee
+## How to reach me 
 
--->💻 Im a cyber security student and am looking for projects and working on them so please do message me if you would like a project made for you. 
+* discord: kaneeeeeeeeeeeeeeeeeeeeeeeeeeee
+ 
+## About me
+I am a cyber security student interested in software development, ethical hacking, penetration testing and offensive security
 
 ## Things I like
 * Programming
